@@ -73,6 +73,10 @@ a real next step.
 useful (starts "mode serius bentar") or interaction (Q&A, "spill"). One post a day. Judge
 by DMs/inquiries, not likes.
 
+Structure per type (humour = none, selling = FAB, objection = SCQA/SDS, serius = PREP) and
+the label every post carries: `content-frameworks.md` in this folder. Substance first, the
+framework never shows in the text.
+
 ## Replies
 
 Replies drive Threads reach (first hour matters most). Posts are drafted and scheduled via
