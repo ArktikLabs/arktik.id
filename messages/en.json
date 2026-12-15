@@ -1174,6 +1174,72 @@
         ],
         "ctaTitle": "Need a second opinion?",
         "ctaDescription": "Tell us what you are weighing up. The first call is free."
+      },
+      "whiteLabel": {
+        "name": "White-label development",
+        "metaTitle": "White-Label Web Development for Agencies | Arktik",
+        "metaDescription": "A senior offshore build team for agencies in the US, UK, EU and Australia. Websites and web apps under your brand, fixed price per project, code in your client's name.",
+        "summary": "Websites and web apps built under your agency's brand, for clients in the US, UK, EU, and Australia.",
+        "title": "Your agency sells it. We build it under your brand.",
+        "intro": [
+          "Agencies win more web work than their own team can build. Hiring for every peak is slow, and freelancers disappear halfway through a project.",
+          "We are a software studio in Indonesia that works as your build team. You keep the client relationship and the brand; we design, build, and hand over the site or app, with the code and accounts in your client's name. We work async in English, with overlap on US mornings, UK and EU afternoons, and the whole Asia-Pacific day."
+        ],
+        "built": [
+          {
+            "title": "Marketing sites",
+            "description": "Five to fifteen pages, fast on phones, with forms, booking, and analytics wired in."
+          },
+          {
+            "title": "E-commerce and catalogues",
+            "description": "Online stores and catalogues with payments, inventory, and order emails."
+          },
+          {
+            "title": "Client portals",
+            "description": "Logins, dashboards, documents, and roles for your client's customers or staff."
+          },
+          {
+            "title": "Web apps and internal tools",
+            "description": "Booking, quoting, CRM integrations, and the admin screens behind them."
+          },
+          {
+            "title": "Automation and AI",
+            "description": "Document handling, lead routing, and assistants connected to the tools your client already uses."
+          },
+          {
+            "title": "Care after launch",
+            "description": "Hosting, fixes, and small changes on a monthly plan, still under your brand."
+          }
+        ],
+        "examplesNote": "Products we built and run ourselves, and websites we have delivered. Client work for agencies stays under their brand, so it is not listed here.",
+        "faq": [
+          {
+            "q": "How much does a project cost?",
+            "a": "A fixed price per project, agreed before work starts. As a guide: a 5 to 8 page marketing site is usually USD 2,500 to 4,000, and a site with booking, a store, or a client portal is usually USD 5,000 to 9,000. Larger web apps are scoped and priced per stage."
+          },
+          {
+            "q": "How does payment work?",
+            "a": "50% to start and 50% at handover for most website projects. Larger builds are split per stage, and you only commit to the next stage once the current one is delivered."
+          },
+          {
+            "q": "How long does it take?",
+            "a": "Most marketing sites take three to five weeks from a complete brief, copy included. Apps depend on scope; you see working software every week."
+          },
+          {
+            "q": "Will my client know about you?",
+            "a": "Only if you want them to. We can work entirely behind your agency, in your project tools, and sign an NDA."
+          },
+          {
+            "q": "Whose name are the code and accounts in?",
+            "a": "Your client's, or yours, from day one. Never ours. You get the repository, the hosting, and every password at handover."
+          },
+          {
+            "q": "What about time zones and communication?",
+            "a": "We work in English, async-first, in your Slack, email, or project board. Our working day overlaps with US mornings, UK and EU afternoons, and Australian and Singapore business hours."
+          }
+        ],
+        "ctaTitle": "Have a project your team can't take on?",
+        "ctaDescription": "Send us the brief or the client's current site. We reply with a scope and a fixed price, usually within one working day."
       }
     }
   },
