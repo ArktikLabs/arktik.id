@@ -27,6 +27,11 @@ export const services: Service[] = [
     examples: [{ type: "product", slug: "jejak-saham" }],
   },
   {
+    slug: "white-label",
+    key: "whiteLabel",
+    examples: [{ type: "product", slug: "gerai" }, { type: "showcase", slug: "lenggah" }, { type: "showcase", slug: "mata-screen-print" }],
+  },
+  {
     slug: "technical-consulting",
     key: "consulting",
     examples: [],

@@ -1174,6 +1174,64 @@
         ],
         "ctaTitle": "Butuh pendapat kedua?",
         "ctaDescription": "Ceritakan apa yang sedang Anda timbang. Obrolan pertamanya gratis."
+      },
+      "whiteLabel": {
+        "name": "White-label untuk agensi",
+        "metaTitle": "Jasa White-Label Website & Aplikasi untuk Agensi | Arktik",
+        "metaDescription": "Tim build untuk agensi digital dan marketing: website dan aplikasi dibangun atas nama brand agensi Anda, harga tetap per proyek, kode atas nama klien.",
+        "summary": "Website dan aplikasi yang kami bangun atas nama brand agensi Anda.",
+        "title": "Agensi Anda yang jual, kami yang bangun atas nama brand Anda.",
+        "intro": [
+          "Agensi sering dapat proyek web lebih banyak dari kapasitas tim sendiri. Merekrut untuk tiap lonjakan itu lambat, dan freelancer kadang hilang di tengah proyek.",
+          "Kami bekerja sebagai tim build Anda. Hubungan dengan klien dan brand tetap di Anda; kami mendesain, membangun, dan menyerahkan website atau aplikasinya, dengan kode dan akun atas nama klien Anda. Kami juga melayani agensi di Amerika, Inggris, Eropa, dan Australia."
+        ],
+        "built": [
+          {
+            "title": "Website marketing",
+            "description": "Lima sampai lima belas halaman, cepat di HP, dengan form, booking, dan analytics."
+          },
+          {
+            "title": "Toko online dan katalog",
+            "description": "Toko online dan katalog dengan pembayaran, stok, dan email pesanan."
+          },
+          {
+            "title": "Portal klien",
+            "description": "Login, dashboard, dokumen, dan peran untuk pelanggan atau staf klien Anda."
+          },
+          {
+            "title": "Aplikasi web dan sistem internal",
+            "description": "Booking, penawaran, integrasi CRM, dan layar admin di belakangnya."
+          },
+          {
+            "title": "Otomasi dan AI",
+            "description": "Pengolahan dokumen, distribusi leads, dan asisten yang tersambung ke tools klien."
+          },
+          {
+            "title": "Perawatan setelah rilis",
+            "description": "Hosting, perbaikan, dan perubahan kecil dengan paket bulanan, tetap atas nama brand Anda."
+          }
+        ],
+        "examplesNote": "Produk yang kami bangun dan jalankan sendiri, serta website yang sudah kami kerjakan. Proyek untuk agensi tetap atas nama brand mereka, jadi tidak kami tampilkan di sini.",
+        "faq": [
+          {
+            "q": "Berapa biayanya?",
+            "a": "Harga tetap per proyek, disepakati tertulis sebelum mulai. Kami kirim ruang lingkup dan angka setelah membaca brief Anda, biasanya dalam satu hari kerja."
+          },
+          {
+            "q": "Bagaimana pembayarannya?",
+            "a": "Untuk website umumnya 50% di awal dan 50% saat serah terima. Proyek besar dibagi per tahap, dan Anda baru lanjut ke tahap berikutnya setelah tahap sekarang selesai."
+          },
+          {
+            "q": "Apakah klien saya tahu soal Arktik?",
+            "a": "Hanya kalau Anda mau. Kami bisa bekerja sepenuhnya di belakang agensi Anda, di tools proyek Anda, dan menandatangani NDA."
+          },
+          {
+            "q": "Kode dan akun atas nama siapa?",
+            "a": "Atas nama klien Anda, atau agensi Anda, sejak hari pertama. Bukan atas nama kami."
+          }
+        ],
+        "ctaTitle": "Ada proyek yang tim Anda tidak sempat pegang?",
+        "ctaDescription": "Kirim brief atau website klien yang sekarang. Kami balas dengan ruang lingkup dan harga tetap, biasanya dalam satu hari kerja."
       }
     }
   },
